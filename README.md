@@ -2,6 +2,8 @@
 
 A beautifully designed, modern personal landing page featuring glassmorphism aesthetics, an animated background, and a live clock. Built as a single HTML file with no external dependencies (aside from Google Fonts) for ultimate simplicity and performance.
 
+![Page Snapshot](page.png)
+
 ## ✨ Features
 
 - **Modern Aesthetics**: Sleek glassmorphism card design with a frosted glass effect and subtle drop shadows.
